@@ -1,0 +1,38 @@
+# Gradle files
+.gradle/
+build/
+out/
+
+# Gradle Wrapper files
+gradle/wrapper/gradle-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+# MacOS files
+.DS_Store
+
+# Logs
+*.log
+
+# Java class files
+*.class
+
+# Generated files
+*.jar
+*.war
+*.ear
+
+# Temporary files
+*.tmp
