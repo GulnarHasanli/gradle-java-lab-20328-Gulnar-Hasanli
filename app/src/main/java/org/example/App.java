@@ -6,7 +6,8 @@ package org.example;
 public class App {
 
     public static void main(String[] args) {
-        System.out.println("Message updated from feature branch.");
+        System.out.println("Gradle build, Git branching, and pull request workflow 
+verified.");
     }
 
     public String getGreeting() {
